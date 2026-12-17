@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>...</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #000;
+      color: #fff;
+      font-family: system-ui, -apple-system, sans-serif;
+      width: 100vw;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      padding: 20px;
+    }
+
+    #question {
+      text-align: center;
+      z-index: 10;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    #main-gif {
+      max-width: 320px;
+      width: 100%;
+      height: auto;
+      border-radius: 12px;
+      margin-bottom: 24px;
+      display: block;
+    }
+
+    #question h1 {
+      font-size: 2rem;
+      margin-bottom: 30px;
+      font-weight: 500;
+    }
+
+    .buttons {
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+    }
+
+    button {
+      padding: 14px 40px;
+      font-size: 1.2rem;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.2s;
+      font-weight: 600;
+    }
+
+    #yes {
+      background: #22c55e;
+      color: white;
+    }
+
+    #yes:hover {
+      background: #16a34a;
+      transform: scale(1.05);
+    }
+
+    #no {
+      background: #ef4444;
+      color: white;
+    }
+
+    #no:hover {
+      background: #dc2626;
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+
+  <div id="question">
+    <img id="main-gif" src="christmas.gif" alt="Christmas GIF">
+    <h1>Do you want to have a merry Christmas?</h1>
+    <div class="buttons">
+      <button id="yes">Yes</button>
+      <button id="no">No</button>
+    </div>
+  </div>
+
+  <script>
+    const yesUrl = "https://youtu.be/bw3_rSRkrjQ";
+    const noUrl = "https://youtu.be/dQw4w9WgXcQ"; 
+    document.getElementById("yes").addEventListener("click", () => {
+      window.open(yesUrl, "_blank", "noopener,noreferrer");
+    });
+
+    document.getElementById("no").addEventListener("click", () => {
+      window.open(noUrl, "_blank", "noopener,noreferrer");
+    });
+  </script>
+
+</body>
+</html>
